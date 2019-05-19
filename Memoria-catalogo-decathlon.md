@@ -86,7 +86,7 @@ Opción que imprime por pantalla “Esperamos volver a verle…” y sale del pr
 -Caso 8:
 Posibilidad de añadir elementos al catálogo de la tienda en caso de ser administrador. El administrador introduce su contraseña y el programa compara a través de la función strcmp de <string.h> si coincide con la contraseña “administrador99” (contraseña empleados de la tienda). Si coincide, se entra en la sentencia condicional if la cual emplea la función “leerFichero” para abrir catalogo.txt (catálogo actual). Para que el administrador pueda modificar dicho catálogo, se llama a la función “anadirFichero”. Esta última función pide el tipo de producto, su nombre y su precio por teclado. 
 
-![](8.3.png)
+![](8.3.PNG)
 
 Si no coincide, se imprime un mensaje de error y se vuelve al menú principal de nuevo.
 
