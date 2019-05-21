@@ -1,0 +1,1 @@
+Las imágenes están subidas en nuevos repositorios como el logotipo que nos pedías en .png, en el wiki hay trozos de código que no los une para que se vean que es código, suelen ser las primeras lineas de código de las funciones explicadas.
