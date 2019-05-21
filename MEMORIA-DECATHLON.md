@@ -76,7 +76,7 @@ void iniciarsesion(int *exito){
 
 En esta función abrimos el fichero de registros en modo lectura y realizamos un bucle para empezar a leer los usuarios y contraseñas que haya dentro del fichero. A continuación, imprimimos un mensaje por pantalla para que el cliente introduzca su usuario y contraseña. 
 Por último, realizamos un bucle for de comprobación con la librería string.h y el strcmp, si coinciden la variable éxito recibe el valor de 1 lo que implica que luego el programa salte al siguiente bucle del programa. Esto lo realizamos a través de punteros.
-En el caso de que el usuario y la contraseña del mismo ya estén registrados el programa pasa al menú el cual está puesto por una función llamada char menú(), con las siguientes opciones: "IMAGEN DEL REPOSITORIO()
+En el caso de que el usuario y la contraseña del mismo ya estén registrados el programa pasa al menú el cual está puesto por una función llamada char menú(), con las siguientes opciones: https://raw.githubusercontent.com/aigora/twE105-dreamteam/master/Men%C3%BA.PNG
 
 En caso de no estar registrado el programa devuelve un mensaje de error y vuelve al bucle inicial donde pide al cliente que se registre o que inicie sesión hasta que sea correcto el inicio de sesión. "IMAGEN REPOSITORIO()"
  
