@@ -134,6 +134,7 @@ Pago con tarjeta de 12 números. Si el cliente introduce un número mayor o meno
  
 Para la realización de esta comprobación se emplea, mediante la librería <string.h>, la función strlen. De esta forma, a través de un if-else el programa devuelve el error de la imagen anterior o no.
 Por el contrario, si el número de tarjeta es de 12 dígitos, se imprime por pantalla el número de tarjeta introducido y se suman las cantidades a pagar para la totalidad del pago. https://raw.githubusercontent.com/aigora/twE105-dreamteam/master/Caso%205.1.PNG
+
 Este proceso se lleva a cabo con un if (para comprobar que se han introducido 12 dígitos) y dentro del mismo se llama a la función “pagoFinal” la cual está diseñada para calcular el precio final. Esta función comprueba primero si el carrito está vacío con una sentencia if. Si tiene objetos dentro, el programa no pide al usuario que añada más artículos, sino que a través de un bucle while se van sumando los precios de los productos seleccionados.
 A continuación, se pregunta si se desea aplicar alguno de los descuentos disponibles en la lista. Las opciones son ‘1’ en caso afirmativo y ‘2’ para rechazar esta opción.
 Según el valor introducido el programa evalúa con un if. En caso de ser ‘1’ el dígito introducido, se llama a la función “leerDescuentos” para abrir el fichero descuentos.txt.
